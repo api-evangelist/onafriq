@@ -72,7 +72,7 @@ Onafriq (formerly MFS Africa) is a pan-African digital payments network headquar
 
 Everything profiled for Onafriq is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/onafriq/](https://apis.io/providers/onafriq/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (10)
 
 - [Onafriq Async Payouts API](https://apis.io/apis/onafriq/onafriq-async-payouts-api/) — Asynchronous payouts designed for Money Transfer Organizations (MTOs) and disbursement partners. Partners create payments to mobile money wallets, cash…
 - [Onafriq Sync Payouts API](https://apis.io/apis/onafriq/onafriq-sync-payouts-api/) — Synchronous payouts custom-built for Mobile Network Operators (MNOs) and partners that require synchronous responses. Transaction results are returned…
@@ -83,15 +83,29 @@ Everything profiled for Onafriq is published on APIs.io rather than in this repo
 - [Onafriq Contacts API](https://apis.io/apis/onafriq/onafriq-contacts-api/) — Contacts API for adding and retrieving customer (payer / payee) records used across Payins, Payouts, and reconciliation workflows on the Enterprise Platform.
 - [Baxi Agent Banking API](https://apis.io/apis/onafriq/baxi-agent-banking-api/) — Onafriq's Nigerian agent-banking platform (Baxi) exposes Virtual Account, Fingerprint (POS biometric activation), and Account Debit (cardless cash-out) APIs…
 - [Onafriq Card Issuance API](https://apis.io/apis/onafriq/onafriq-card-issuance-api/) — Card issuance and processing platform for partners launching physical and virtual prepaid card programs, including Visa virtual card creation, lifecycle…
+- [Onafriq API](https://apis.io/apis/onafriq/onafriq-api/) — Onafriq API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-11); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (2)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Onafriq Webhooks](https://apis.io/asyncapis/onafriq/onafriq-webhooks/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Onafriq API Rules](https://apis.io/rules/onafriq/onafriq-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Onafriq Authentication](https://apis.io/security/onafriq/onafriq-authentication/)
 - [Onafriq Domain Security](https://apis.io/security/onafriq/onafriq-domain-security/)
 - [Onafriq Trust Center](https://apis.io/security/onafriq/onafriq-trust-center/)
 
@@ -101,6 +115,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://onafriq.com)
 - [Documentation](https://developer.mfsafrica.com)
+- [Getting started](https://developers.onafriq.com/docs/card-issuance/o4s4drespbv5l-overview)
 - [Blog](https://onafriq.com/insights)
 - [Compliance](https://security.onafriq.com/)
 - [GitHub](https://github.com/mfsafrica)
